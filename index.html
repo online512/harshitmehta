@@ -1,11 +1,9 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090705">
-<title>HARSHIT MEHTA</title>
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harshit</title>
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -24,47 +22,139 @@ src="https://www.facebook.com/tr?id=1166679523003355&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
 
-<!-- Keep your existing CSS here, unchanged -->
+<style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+
+/* THEME: Burgundy + Champagne Gold on cream — a premium "player card" (shield shape, gold
+   frame, logo as the player photo, formats as attributes). Pure CSS — light for small phones. */
+:root{
+  --w1:#4A0B24;--w2:#7A1740;--w3:#A02458;
+  --g1:#F7E4A6;--g2:#E2B84F;--g3:#B58422;
+  --gold:linear-gradient(135deg,#F7E4A6 0%,#E2B84F 45%,#B58422 100%);
+  --ink:#2A0A18;--mut:#9A7A86;--cream:#FFF7EE;--line:#F0D9C4
+}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;
+  color:var(--ink);min-height:100vh;overflow-x:hidden;
+  background:radial-gradient(circle at 50% -4%,#F6D5DF 0,transparent 46%),radial-gradient(circle at 100% 65%,#FBE9D2 0,transparent 40%),var(--cream);
+}
+.wrap{max-width:440px;margin:0 auto;padding:18px 16px 0;min-height:100vh;display:flex;flex-direction:column}
+
+.chip{align-self:center;display:inline-flex;align-items:center;gap:7px;background:#fff;border:1.5px solid var(--line);color:var(--w2);
+  border-radius:30px;padding:6px 14px;font-size:10px;font-weight:900;letter-spacing:2px;text-transform:uppercase;box-shadow:0 3px 8px rgba(122,23,64,.12)}
+.dot{width:7px;height:7px;border-radius:50%;background:#18B26B;animation:bl 1.3s ease-in-out infinite}
+@keyframes bl{50%{opacity:.25}}
+
+/* PLAYER CARD */
+.cw{width:min(300px,86%);margin:20px auto 0;filter:drop-shadow(0 18px 20px rgba(74,11,36,.4));animation:fl 4.5s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-6px)}}
+.card{clip-path:polygon(9% 0,91% 0,100% 9%,100% 83%,50% 100%,0 83%,0 9%);background:var(--gold);padding:4px}
+.face{
+  clip-path:polygon(9% 0,91% 0,100% 9%,100% 83%,50% 100%,0 83%,0 9%);
+  background:radial-gradient(circle at 50% 18%,var(--w3) 0,var(--w2) 38%,var(--w1) 100%);
+  padding:26px 18px 64px;text-align:center;color:#fff;position:relative
+}
+.face::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(60deg,rgba(247,228,166,.06) 0 2px,transparent 2px 12px)}
+.face > *{position:relative}
+.rk{font-size:9.5px;font-weight:900;letter-spacing:3px;color:var(--g1);text-transform:uppercase}
+.lw{position:relative;width:104px;height:104px;margin:12px auto 10px}
+.lw::before{content:'';position:absolute;inset:-12px;border-radius:50%;background:radial-gradient(circle,rgba(247,228,166,.45),transparent 68%);animation:gl 3s ease-in-out infinite}
+@keyframes gl{50%{transform:scale(1.1);opacity:.65}}
+.logo{position:relative;width:100%;height:100%;border-radius:50%;background:var(--gold);padding:4px;box-shadow:0 8px 16px rgba(0,0,0,.45)}
+.logo .in{width:100%;height:100%;border-radius:50%;overflow:hidden;background:#F3DDE5;display:flex;align-items:center;justify-content:center;border:2px solid var(--w1)}
+.logo img{width:100%;height:100%;object-fit:cover;display:block}
+.logo .fb{display:none;font-size:38px}
+.nm{font-size:clamp(28px,10vw,38px);font-weight:900;line-height:.95;letter-spacing:.5px;text-transform:uppercase;
+  background:var(--gold);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 2px 0 rgba(0,0,0,.35))}
+.pos{display:inline-block;margin-top:8px;border-top:1px solid var(--g2);border-bottom:1px solid var(--g2);padding:4px 10px;font-size:10px;font-weight:900;letter-spacing:3px;color:var(--g1);text-transform:uppercase}
+.at{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px;margin:16px auto 0;max-width:210px;text-align:left}
+.at div{display:flex;align-items:center;justify-content:space-between;font-size:12px;font-weight:900;letter-spacing:1px;color:#fff;padding:5px 8px;border-radius:6px;background:rgba(0,0,0,.22);border:1px solid rgba(247,228,166,.35)}
+.at b{color:var(--g1);font-size:12px}
+.tg{position:absolute;left:0;right:0;bottom:22px;font-size:9.5px;font-weight:900;letter-spacing:3px;color:var(--g1);text-transform:uppercase}
+
+.sub{text-align:center;font-size:13.5px;line-height:1.7;color:#6E4A58;margin:22px 6px 0}
+.sub b{color:var(--ink)}
+
+/* CTA */
+.cta{position:relative;display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:20px;padding:16px 8px;border:0;border-radius:14px;cursor:pointer;overflow:hidden;
+  -webkit-appearance:none;appearance:none;background:linear-gradient(180deg,var(--w3),var(--w2) 55%,var(--w1));color:var(--g1);
+  font-size:16px;font-weight:900;letter-spacing:1px;text-transform:uppercase;border:2px solid var(--g2);
+  box-shadow:0 7px 0 #2E0616,0 14px 22px rgba(74,11,36,.4);animation:cp 2.5s ease-in-out infinite}
+.cta::before{content:'';position:absolute;top:0;left:0;right:0;height:50%;background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,0))}
+.cta::after{content:'';position:absolute;top:0;bottom:0;width:34%;left:-60%;background:linear-gradient(100deg,transparent,rgba(247,228,166,.6),transparent);animation:sh 3s ease-in-out infinite}
+@keyframes sh{0%{left:-60%}55%,100%{left:130%}}
+@keyframes cp{50%{transform:scale(1.02)}}
+.cta span{position:relative;z-index:1}
+.cta:active{transform:translateY(7px);box-shadow:0 0 0 #2E0616;animation:none}
+.free{text-align:center;font-size:10.5px;color:var(--mut);margin-top:12px;letter-spacing:1px}
+
+/* FEATURES */
+.lbl{font-size:10px;font-weight:900;letter-spacing:3px;color:var(--mut);text-transform:uppercase;margin:26px 2px 10px;display:flex;align-items:center;gap:8px}
+.lbl::after{content:'';flex:1;height:2px;background:var(--line)}
+.row{display:flex;align-items:center;gap:13px;margin-bottom:9px;padding:12px 14px;background:#fff;border:1.5px solid var(--line);border-left:5px solid var(--g2);border-radius:14px;box-shadow:0 5px 12px rgba(122,23,64,.08)}
+.ic{width:40px;height:40px;flex-shrink:0;border-radius:12px;background:linear-gradient(135deg,var(--w3),var(--w1));display:flex;align-items:center;justify-content:center;font-size:19px;box-shadow:0 5px 10px rgba(74,11,36,.35),inset 0 1px 0 rgba(247,228,166,.5)}
+.row .n{font-size:13.5px;font-weight:900}
+.row .s{font-size:11px;color:var(--mut);margin-top:1px}
+
+.cta2{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:16px;padding:14px 8px;background:#fff;color:var(--w2);border:2.5px solid var(--w2);border-radius:14px;cursor:pointer;
+  font-size:14px;font-weight:900;letter-spacing:1px;text-transform:uppercase;-webkit-appearance:none;appearance:none}
+.cta2:active{background:#F9E8EF}
+
+.footer{margin-top:auto;padding:22px 2px 18px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px;font-size:10.5px;color:var(--mut)}
+.footer a{color:var(--w2);font-weight:900;text-decoration:none}
+
+@media (max-width:340px){
+  .wrap{padding:14px 10px 0}
+  .cw{width:92%}
+  .face{padding:22px 12px 58px}
+  .lw{width:88px;height:88px}
+  .cta{font-size:14px}
+}
+@media (prefers-reduced-motion:reduce){.cw,.lw::before,.cta,.cta::after,.dot{animation:none}}
+</style>
 </head>
 <body>
-  
-<style>
-*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:#080705;color:#f8edcf;font-family:Arial,Helvetica,sans-serif}
-body{min-height:100svh;overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 20%,#b47d232e,transparent 48%),linear-gradient(145deg,#050403,#171008 52%,#050403);z-index:0}
-.grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.3'/%3E%3C/svg%3E")}
-main{position:relative;z-index:2;min-height:100svh;display:flex;justify-content:center;align-items:center;padding:24px 14px}
-.wrap{width:min(100%,480px);text-align:center;animation:enter 1s cubic-bezier(.2,.8,.2,1) both}
-.eyebrow{font-size:9px;letter-spacing:.48em;text-transform:uppercase;color:#c9a45b;margin:0 0 17px}
-.frame{position:relative;width:min(100%,390px);margin:0 auto 24px;padding:1px;border-radius:5px;background:linear-gradient(135deg,#f5d98c,#8d5d19 38%,#f2d27a 70%,#65420f);box-shadow:0 18px 70px #000,0 0 38px #c18a2930;animation:float 6s ease-in-out infinite}
-.frame:before{content:"";position:absolute;inset:-8px;border:1px solid #d6aa583b;border-radius:8px;pointer-events:none}
-.frame img{display:block;width:100%;height:auto;border-radius:4px}
-h1{font-family:Georgia,serif;font-weight:500;letter-spacing:.25em;font-size:clamp(24px,7vw,34px);margin:0;color:#f8e8bd}
-.sub{font-size:9px;letter-spacing:.42em;text-transform:uppercase;color:#b9a47b;margin:10px 0 22px}
-.line{height:1px;width:48px;background:linear-gradient(90deg,transparent,#e4bd70,transparent);margin:0 auto 21px}
-.join{display:flex;align-items:center;justify-content:center;gap:12px;width:min(100%,300px);margin:auto;padding:16px 20px;border:1px solid #f0ca78;border-radius:50px;background:linear-gradient(110deg,#ffe5a0,#c18b32 48%,#f6d889);color:#160f05;text-decoration:none;font-size:12px;font-weight:800;letter-spacing:.19em;text-transform:uppercase;box-shadow:0 0 18px #e8b74d75,0 0 48px #d69b3445,inset 0 1px #fff5c9;transition:transform .25s,box-shadow .25s}
-.join:hover{transform:translateY(-3px);box-shadow:0 0 24px #f3c96c,0 0 60px #d69b3480}.join svg{width:19px;height:19px;fill:#160f05}
-.foot{font-size:8px;letter-spacing:.28em;color:#927b52;text-transform:uppercase;margin:20px 0 0}
-.orb{position:fixed;width:280px;height:280px;border:1px solid #d4a84b18;border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none;z-index:1;animation:ring 8s ease-out infinite}
-@keyframes enter{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
-@keyframes ring{0%{transform:translate(-50%,-50%) scale(.65);opacity:0}25%{opacity:.65}100%{transform:translate(-50%,-50%) scale(1.7);opacity:0}}
-@media(max-width:420px){main{padding:18px 12px}.frame{width:min(100%,350px);margin-bottom:20px}.eyebrow{margin-bottom:13px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
-</style></head><body><div class="grain"></div><div class="orb"></div><main><section class="wrap" aria-label="Martin M community">
-<p class="eyebrow">Discipline builds freedom</p>
-<div class="frame"><img src="https://raw.githubusercontent.com/online512/harshitmehta/8682f809b6fd42b77bdb6ba5d12aeaca48a9c28b/photo_2026-12-12_21-47-09.jpg" alt="Martin M — more than a channel, a lifestyle"></div>
-<h1>HARSHIT MEHTA</h1><p class="sub">More than a channel · A lifestyle</p><div class="line"></div>
-<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.7 3.3 18.4 20c-.25 1.18-.92 1.47-1.87.92l-5.18-3.82-2.5 2.4c-.28.28-.52.52-1.07.52l.37-5.28 9.6-8.67c.42-.37-.09-.58-.65-.21L5.23 13.18.1 11.57c-1.12-.35-1.14-1.12.23-1.64L20.4 2.2c.92-.34 1.73.22 1.3 1.1Z"/></svg>Join Now</a>
-<p class="foot">Real talks · Exclusive updates · Bigger moves</p></section></main>
-<script>document.addEventListener('click',function(e){if(e.target.closest('a'))return;window.location.href='https://t.me/+xoZvi-Ja7j9hZDc1'});</script>
-</body></html>
-<script>
-document.addEventListener('click',function(e){
-  if(e.target.closest('a'))return;
-  window.location.href='https://t.me/+xoZvi-Ja7j9hZDc1';
-});
-</script>
+<div class="wrap">
 
+  <div class="chip"><span class="dot"></span>Cricket Telegram Channel</div>
+
+  <div class="cw"><div class="card"><div class="face">
+    <div class="rk">★ Cricket Predictor ★</div>
+    <div class="lw"><div class="logo"><div class="in">
+      <img src="png.jpg" alt="Sunil Bhatia" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+      <span class="fb">🏏</span>
+    </div></div></div>
+    <h1 class="nm">Harshit<br>Mahta</h1>
+    <div class="pos">Official Channel</div>
+    <div class="at"><div>IPL <b>✓</b></div><div>T20 <b>✓</b></div><div>ODI <b>✓</b></div><div>TEST <b>✓</b></div></div>
+    <div class="tg">Telegram</div>
+  </div></div></div>
+
+  <p class="sub">Daily <b>cricket predictions &amp; tips</b> — match se pehle ki update seedha Telegram par. Free join karo.</p>
+
+  <button class="cta" id="btn1"><span>▶ JOIN ON TELEGRAM</span></button>
+  <div class="free">FREE TO JOIN · TAP KARO, CHANNEL KHUL JAYEGA</div>
+
+  <div class="lbl">Channel mein kya milega</div>
+  <div class="row"><div class="ic">🏏</div><div><div class="n">Match Predictions</div><div class="s">IPL · T20 · ODI · Test</div></div></div>
+  <div class="row"><div class="ic">⚡</div><div><div class="n">Match Alerts</div><div class="s">Match se pehle update</div></div></div>
+  <div class="row"><div class="ic">📊</div><div><div class="n">Daily Tips</div><div class="s">Har din nayi tips</div></div></div>
+  <div class="row"><div class="ic">💬</div><div><div class="n">Cricket Community</div><div class="s">Cricket fans ke saath</div></div></div>
+
+  <div class="footer">
+    <span>© Harshit Mehta</span>
+    <span>Ads by <a href="https://t.me/adveroagency" target="_blank" rel="noopener">@Stokesads</a></span>
+  </div>
+
+</div>
+<script>
+function go(){
+  if(typeof fbq!=='undefined'){ fbq('track','Subscribe'); }
+  setTimeout(function(){ window.open('https://t.me/+xoZvi-Ja7j9hZDc1','_blank'); },300);
+}
+document.getElementById('btn1').addEventListener('click',go);
+document.getElementById('btn2').addEventListener('click',go);
+</script>
 </body>
 </html>
